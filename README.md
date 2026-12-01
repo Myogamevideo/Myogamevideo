@@ -5,6 +5,7 @@
 **OpenStudio · Clermont-Ferrand**
 
 [![Site](https://img.shields.io/badge/Site-myogamevideo.github.io-2563eb?style=for-the-badge&logo=githubpages&logoColor=white)](https://myogamevideo.github.io/bougrat-alexandre/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alexandrebougrat-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandrebougrat)
 
 </div>
 
