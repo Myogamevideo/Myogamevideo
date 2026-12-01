@@ -28,10 +28,10 @@ Aussi : API Platform, Thelia, DDEV, Home Assistant.
 ## Activité
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Myogamevideo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Myogamevideo&show_icons=true&hide_border=true" alt="Statistiques GitHub" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <img src="assets/stats-light.svg" alt="Statistiques GitHub" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Myogamevideo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Myogamevideo&layout=compact&hide_border=true" alt="Langages les plus utilisés" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg" />
+  <img src="assets/langs-light.svg" alt="Langages les plus utilisés" />
 </picture>
